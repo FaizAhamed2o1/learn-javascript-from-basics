@@ -46,6 +46,48 @@ console.log("Welcome to Day 02!");
 // let address = "Chittagong";
 // console.log(address);
 
-// reassigning let: successful
+// // reassigning let: successful
 // address = "Chittagong";
 // console.log(address);
+
+// ? example for "const":
+// const address = "Dhaka";
+// console.log(address);
+
+// // redeclaring const: gives an error
+// const address = "Chittagong";
+// console.log(address);
+
+// // reassigning const: gives an error
+// address = "Chittagong";
+// console.log(address);
+
+// * Primitive and Non-primitive data types
+/**
+ * ------Primitive Datatypes------:
+ * 1. `String` - texts like "hello"
+ * 2. `number` - numeric values like 1,2,-4,0.4 etc
+ * 3. `boolean` - true or false
+ * 4. `undefined` - Automatically assigned when a variable is declared but has not been assigned any value. example: (let x;)
+ * 5. `null` - Represents "nothing". example:(let x = null). null is usually assigned explicitly by the programmer.
+ * 6. `BigInt` - Large numbers. example: (BigInt(23423423234234234))
+ * 7. `Symbol` - Unique identifiers. example:(Symbol("id"))
+ *
+ *
+ *
+ * ------Non-Primitive Datatypes------
+ * 1. `Object` - Collection of key-value pairs
+ * 2. `Array` - Ordered list of values
+ * 3. `Function` - Code that can be executed
+ */
+
+// ? Example for Object:
+// let student = {
+//   name: "Faiz",
+//   age: 28,
+//   isEnrolled: true,
+// };
+// console.log(student.name);
+
+// ? Example for array:
+let add = [1, 2, 3, 4, 5];
