@@ -4,7 +4,7 @@ Here, I am trying to learn Javascript from the basics topic by topic everyday an
 
 # What I have Learned so far
 
-## Day 01:
+## Day 01: Intro to Javascript and Setting up environments
 
 - Including script tag inside head tag
 - How the browser loads the HTML, CSS and Javascript
@@ -13,7 +13,7 @@ Here, I am trying to learn Javascript from the basics topic by topic everyday an
 - The async attribute
 - The defer attribute
 
-## Day 02:
+## Day 02: Variables and Data Types in Javascript
 
 - Why do we use variables
 - Rules to name a variable
@@ -26,3 +26,16 @@ Here, I am trying to learn Javascript from the basics topic by topic everyday an
   - Tokenizing
   - Parsing
   - Interpreting
+
+## Day 03: Operators and Expressions in Javascript
+
+- Operators, Operands and Expressions
+- Arithmetic Operators
+- Pre increment and post increment
+- Assignment operators
+- Comparison operators
+- Logical operators
+- Bitwise operators
+- Grouping operator
+- Typeof operator
+- ✅ Task completed
