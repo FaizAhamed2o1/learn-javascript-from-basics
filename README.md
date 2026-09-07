@@ -39,3 +39,13 @@ Here, I am trying to learn Javascript from the basics topic by topic everyday an
 - Grouping operator
 - Typeof operator
 - ✅ Task completed
+
+## Day 04: Mastering Controlflow in Javascript
+
+- if else condition
+- if, else if, else condition
+- nested if else
+- switch case
+- when to use switch case and when to use if else
+- Fall through in switch case
+- ✅ Task completed
